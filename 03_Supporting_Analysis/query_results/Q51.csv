@@ -1,0 +1,11 @@
+population,age_bucket,requisitions
+Completed (time to fill),1. 0-30 days,110
+Completed (time to fill),2. 31-45 days,994
+Completed (time to fill),3. 46-60 days,253
+Completed (time to fill),4. 61-90 days,15
+Completed (time to fill),5. Over 90 days,17
+Open (age at 2026-12-31),1. 0-30 days,3
+Open (age at 2026-12-31),2. 31-45 days,22
+Open (age at 2026-12-31),3. 46-60 days,33
+Open (age at 2026-12-31),4. 61-90 days,48
+Open (age at 2026-12-31),5. Over 90 days,161

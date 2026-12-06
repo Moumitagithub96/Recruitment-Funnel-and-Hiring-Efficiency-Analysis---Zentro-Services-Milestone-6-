@@ -1,0 +1,74 @@
+id,description,status,rows_returned
+S01,Load the requisition file as untyped text.,OK,1
+S02,Load the application/interview file as untyped text.,OK,1
+S03,Load the calendar dimension as untyped text.,OK,1
+Q01,List the tables available in the database with their column counts.,OK,3
+Q02,Count the records in every source table.,OK,3
+Q03,Inspect the inferred schema of each source file (types DuckDB detects from the CSV).,OK,69
+Q04,Profile NULL values per column in the two fact tables.,OK,56
+Q05,Identify duplicate records and duplicate keys.,OK,6
+Q06,Inspect every recruitment status field and its values.,OK,28
+Q07,Inspect the date range and fill rate of every date column.,OK,8
+Q08,Validate primary-key uniqueness and foreign-key coverage between the tables.,OK,7
+Q09,"Validate join cardinality (applications per requisition, rows per application).",OK,4
+Q10,Standardise dates and numbers - count values that fail to convert to the target type.,OK,9
+Q11,"Prepare the clean requisition-level dataset (typed, with status flags and size bands).",OK,1
+Q12,Prepare the application-level dataset (one row per Candidate_ID; personal data excluded).,OK,1
+Q13,Aggregate interview events to application grain (guards against multiple interview rows).,OK,1
+Q14,Aggregate offer events to application grain (one offer per application expected).,OK,1
+Q15,"Aggregate verification, training and joining events to application grain (post-offer only).",OK,1
+Q16,"Build the unified recruitment journey (LEFT JOINs keep every application, incl. drop-offs).",OK,1
+Q17,"Reconcile row counts before and after every preparation step (no loss, no multiplication).",OK,8
+Q18,"Run data-quality rule checks on dates, sequences and status logic (issues are flagged, not deleted).",OK,20
+Q19,Confirm stage flags are nested (no record reaches a stage without the previous one).,OK,1
+Q20,Build the requisition outcome table (requisition grain; time to fill = start to last actual join).,OK,1
+Q21,"Distinguish open, filled, closed and cancelled requisitions with their outcomes.",OK,4
+Q22,Calculate the headline baseline KPIs (one row per metric).,OK,22
+Q23,Requisition-grain funnel (how many requisitions reach each stage at least once).,OK,6
+Q24,"Consolidated six-stage funnel (stage 1 at requisition grain; stages 2-6 on all 200,355 applications).",OK,1
+Q25,Display the consolidated funnel with each stage's share of all application losses.,OK,6
+Q26,Same funnel restricted to completed requisitions (removes open-pipeline and cancellation effects).,OK,5
+Q27,"Break down where candidates leave at each losing transition, with the recorded status and reason.",OK,34
+Q28,Reconcile the funnel - stage losses add up to total losses and conversions multiply to the overall rate.,OK,1
+Q29,Monthly funnel by application month (all applications; recent months are still in progress).,OK,36
+Q30,Quarterly funnel for completed requisitions by requisition start quarter (like-for-like trend).,OK,10
+Q31,Year-on-year trend for completed requisitions (is efficiency improving or deteriorating?).,OK,3
+Q32,Classify major drop-off stages using both mandatory tests (>=20% of losses; >=1.5x average rate).,OK,4
+Q33,Sensitivity check - repeat test 2 excluding the zero-loss Selection->Offer step from the average.,OK,3
+Q34,Unpivot each application into its five segment dimensions (one row per application per dimension).,OK,1
+Q35,Build the segment performance table with size rules and performance classifications.,OK,1
+Q36,"Application source performance, comparing each source's share of applications with its share of joins.",OK,18
+Q37,Source conversion on completed requisitions only (checks the source ranking is not a mix effect).,OK,18
+Q38,Recruiter performance - raw (unadjusted) view.,OK,25
+Q39,"Recruiter requisition mix (cancelled, open and very large requisitions differ by recruiter).",OK,25
+Q40,"Recruiter conversion adjusted for department, priority, requisition size and status (leave-own-out benchmark).",OK,1
+Q41,Rank recruiters before and after adjustment and classify against the 20% rule.,OK,25
+Q42,Recruiter time to fill adjusted for requisition size (median gap to the size-band median).,OK,25
+Q43,Department performance.,OK,10
+Q44,"Department conversion on completed requisitions only, with requisition size context.",OK,10
+Q45,Location performance.,OK,27
+Q46,Job role performance.,OK,20
+Q47,List segments excluded or flagged as low confidence by the minimum-size rules.,OK,4
+Q48,Median duration of every stage interval that the data supports (PERCENTILE_CONT).,OK,7
+Q49,"Stage durations for joined candidates only, so every interval belongs to the same completed journeys.",OK,1
+Q50,Interview-to-offer and application-to-interview time by number of interview rounds.,OK,3
+Q51,Requisition ageing against the 45-day target (completed reqs by time to fill; open reqs by current age).,OK,10
+Q52,45-day breach rate by requisition size and priority (completed requisitions).,OK,20
+Q53,Planned duration (Expected_Closing_Date) versus actual time to fill by requisition size.,OK,5
+Q54,DD1 Level 1 - Offer outcomes on live requisitions (cancelled requisitions separated out).,OK,2
+Q55,DD1 Level 2 - Joining rate by salary gap (offered vs expected) on completed requisitions.,OK,4
+Q56,DD1 Level 3 - Verification status within each salary band (separates the two effects).,OK,11
+Q57,"DD1 Level 4 - Which verification outcome blocks joins, and how much of offer loss sits there.",OK,9
+Q58,DD1 Level 4b - Cleared candidates who still did not join: status and recorded reason.,OK,28
+Q59,DD2 Level 1 - Completed requisitions against the 45-day target.,OK,1
+Q60,DD2 Level 2 - Breach rate by requisition size band.,OK,4
+Q61,"DD2 Level 3 - Within small/medium requisitions (<=50 positions), do priority or department explain breaches?",OK,14
+Q62,"DD2 Level 4 - Stage decomposition of the final hire's journey, late vs on-time requisitions.",OK,4
+Q63,"DD2 supporting - Hiring pace: joins per week of requisition life, by size band.",OK,4
+Q64,"Prioritisation matrix - every finding scored on loss volume, loss rate and controllability.",OK,9
+Q65,Validate source record counts against the CSV files.,OK,3
+Q66,"Validate grain, duplicate IDs and join multiplication in the journey table.",OK,6
+Q67,Validate funnel reconciliation and stage-conversion reconciliation.,OK,4
+Q68,Validate joining counts against the requisition Actual_Hires field and cancelled requisitions.,OK,5
+Q69,Validate the median calculation (PERCENTILE_CONT vs an exact ROW_NUMBER median).,OK,2
+Q70,Validate the 45-day threshold is applied consistently (strictly greater than 45 days = breach).,OK,4

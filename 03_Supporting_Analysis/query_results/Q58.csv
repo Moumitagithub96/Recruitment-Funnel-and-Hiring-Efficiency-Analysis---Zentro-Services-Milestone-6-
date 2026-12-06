@@ -1,0 +1,29 @@
+joining_status,rejection_reason,lost_offers,pct_of_cleared_losses,median_salary_gap_pct
+Offer Declined,Lost Contact,264,7.59,-2.675
+Offer Declined,Salary Issue,260,7.47,-2.925
+Offer Declined,Documents Missing,255,7.33,-2.11
+Offer Declined,Counter Offer Accepted,250,7.18,-2.105
+Offer Declined,Already Joined Elsewhere,243,6.98,-1.71
+Offer Declined,Medical Issue,233,6.7,-2.53
+Offer Declined,Offer Declined,220,6.32,-2.1950000000000003
+On Hold,Already Joined Elsewhere,129,3.71,-1.42
+On Hold,Offer Declined,126,3.62,-2.4
+On Hold,Counter Offer Accepted,126,3.62,-1.8599999999999999
+On Hold,Salary Issue,121,3.48,-1.34
+On Hold,Lost Contact,100,2.87,-1.435
+On Hold,Medical Issue,99,2.84,-3.0
+On Hold,Documents Missing,98,2.82,-2.1100000000000003
+No Show,Already Joined Elsewhere,93,2.67,-0.9
+No Show,Medical Issue,83,2.39,-1.8
+No Show,Offer Declined,81,2.33,-0.53
+No Show,Lost Contact,80,2.3,-3.4450000000000003
+No Show,Documents Missing,79,2.27,-3.99
+No Show,Counter Offer Accepted,79,2.27,-2.65
+No Show,Salary Issue,78,2.24,-2.59
+Waitlisted,Salary Issue,66,1.9,-2.895
+Waitlisted,Lost Contact,60,1.72,-2.0949999999999998
+Waitlisted,Offer Declined,57,1.64,-0.62
+Waitlisted,Already Joined Elsewhere,55,1.58,-1.17
+Waitlisted,Documents Missing,54,1.55,-3.8549999999999995
+Waitlisted,Counter Offer Accepted,46,1.32,-3.295
+Waitlisted,Medical Issue,45,1.29,-1.41

@@ -1,0 +1,6 @@
+check_name,expected,actual
+Joins in journey = SUM(Actual_Hires),64966.0,64966.0
+Requisitions where joins <> Actual_Hires,0.0,0.0
+Joins on cancelled requisitions,0.0,0.0
+Joined records lacking a joining date,0.0,0.0
+Accepted-offer proxy is not counted as a join (non-declined offers > joins),1.0,1.0

@@ -1,0 +1,3 @@
+check_name,expected,actual
+Requisition time-to-fill median,39.0,39.0
+Hire-level time-to-fill median,31.0,31.0

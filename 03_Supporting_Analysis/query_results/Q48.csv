@@ -1,0 +1,8 @@
+interval_name,population,records,p25_days,median_days,p75_days,max_days
+Requisition start -> application,all applications,200355,6.0,13.0,25.0,180
+Application -> interview (scheduling delay),interviews completed,128290,3.0,6.0,8.0,12
+Interview -> selection/offer,offers issued,110049,0.0,1.0,2.0,3
+Offer -> joining,actual joins,64966,5.0,9.0,12.0,15
+Requisition start -> joining (hire-level time to fill),actual joins,64966,22.0,31.0,49.0,203
+Requisition start -> last join (requisition time to fill),completed reqs with joins,1389,34.0,39.0,44.0,203
+Requisition start -> first join,completed reqs with joins,1389,9.0,11.0,14.0,31

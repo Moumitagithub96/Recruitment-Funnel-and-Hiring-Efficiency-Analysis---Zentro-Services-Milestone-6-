@@ -1,0 +1,12 @@
+verification_group,salary_gap_band,offers,joins,offer_to_join_pct,lost_offers
+BGV Pass + Documents Complete,,57930,54450.0,93.99,3480.0
+BGV Pass + Documents Complete,1. More than 5% below expectation,10733,9649.0,89.9,1084.0
+BGV Pass + Documents Complete,2. 0-5% below expectation,18059,16876.0,93.45,1183.0
+BGV Pass + Documents Complete,3. 0-5% above expectation,18471,17293.0,93.62,1178.0
+BGV Pass + Documents Complete,4. 5% or more above expectation,10667,10632.0,99.67,35.0
+Not cleared (Fail / Pending / Incomplete),,21229,0.0,0.0,21229.0
+Not cleared (Fail / Pending / Incomplete),1. More than 5% below expectation,6680,0.0,0.0,6680.0
+Not cleared (Fail / Pending / Incomplete),2. 0-5% below expectation,7092,0.0,0.0,7092.0
+Not cleared (Fail / Pending / Incomplete),3. 0-5% above expectation,7242,0.0,0.0,7242.0
+Not cleared (Fail / Pending / Incomplete),4. 5% or more above expectation,215,0.0,0.0,215.0
+,,79159,54450.0,68.79,24709.0

@@ -1,0 +1,3 @@
+req_group,offers,joins,offer_to_join_pct,lost_offers,explicitly_declined,no_show_after_offer,on_hold,waitlisted,offer_cancelled,median_offer_to_join_days
+Live requisition (Filled/Closed/Open),99827,64966.0,65.08,34861.0,15565,5235,7016,3526,3519,9.0
+Cancelled requisition,10222,0.0,0.0,10222.0,4575,1548,2078,1015,1006,

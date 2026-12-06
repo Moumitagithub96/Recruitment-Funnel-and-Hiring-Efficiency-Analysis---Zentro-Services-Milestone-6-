@@ -1,0 +1,7 @@
+stage_no,stage,requisitions,pct_of_raised
+1,Requisition raised,1800,100.0
+2,Received >=1 application,1800,100.0
+3,Completed >=1 interview,1800,100.0
+4,Selected >=1 candidate,1800,100.0
+5,Issued >=1 offer,1800,100.0
+6,Achieved >=1 actual join,1656,92.0

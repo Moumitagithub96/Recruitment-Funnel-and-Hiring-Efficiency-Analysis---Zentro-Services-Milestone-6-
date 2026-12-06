@@ -1,0 +1,5 @@
+stage_no,transition,entering,dropoff_volume,dropoff_pct,avg_stage_dropoff_pct,relative_dropoff_rate,share_of_total_losses_pct,test1_share_ge_20pct,test2_rate_ge_1_5x_avg,classification
+2,Application -> next stage,200355.0,72065.0,35.97,22.79,1.58,53.23,Yes,Yes,MAJOR
+3,Interview -> next stage,128290.0,18241.0,14.22,22.79,0.62,13.47,No,No,Not major
+4,Selection -> next stage,110049.0,0.0,0.0,22.79,0.0,0.0,No,No,Not major
+5,Offer -> next stage,110049.0,45083.0,40.97,22.79,1.8,33.3,Yes,Yes,MAJOR

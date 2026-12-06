@@ -1,0 +1,11 @@
+department,completed_reqs,applications,joins,conversion_pct,offer_to_join_pct,median_positions_per_application
+Management,76,3094,966.0,31.22,56.72,17.0
+Human Resources,77,3215,1007.0,31.32,56.64,18.0
+Customer Support,33,1408,446.0,31.68,57.47,21.0
+Sales,60,2407,764.0,31.74,60.11,19.0
+Administration,23,870,278.0,31.95,56.97,19.0
+Operations,161,14139,5077.0,35.91,64.94,35.0
+Logistics,303,33886,12572.0,37.1,67.26,47.0
+Supply Chain,445,59735,23051.0,38.59,71.37,64.0
+Mobility,115,12273,4741.0,38.63,70.52,44.0
+Household Services,96,13504,5548.0,41.08,72.9,77.0

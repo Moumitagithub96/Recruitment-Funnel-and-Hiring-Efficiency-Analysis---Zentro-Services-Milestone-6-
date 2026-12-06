@@ -1,0 +1,5 @@
+relationship,min_rows,median_rows,max_rows,parent_keys
+Applications per requisition,4,62.5,2858,1800
+Rows per Candidate_ID,1,1.0,1,200355
+Offer records per Candidate_ID,1,1.0,1,110049
+Requisition rows per Job_ID,1,1.0,1,1800

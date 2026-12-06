@@ -1,0 +1,15 @@
+factor,value,completed_reqs,reqs_over_45,pct_over_45,median_ttf_days
+Department,Household Services,81,16.0,19.8,39.0
+Department,Mobility,99,19.0,19.2,37.0
+Department,Supply Chain,357,63.0,17.6,39.0
+Department,Sales,60,9.0,15.0,36.0
+Department,Logistics,251,36.0,14.3,38.0
+Department,Management,76,10.0,13.2,35.0
+Department,Customer Support,33,4.0,12.1,36.0
+Department,Operations,146,17.0,11.6,38.0
+Department,Human Resources,77,7.0,9.1,37.0
+Department,Administration,23,2.0,8.7,37.0
+Priority,Critical,125,21.0,16.8,38.0
+Priority,High,239,37.0,15.5,38.0
+Priority,Low,360,55.0,15.3,38.0
+Priority,Medium,479,70.0,14.6,38.0

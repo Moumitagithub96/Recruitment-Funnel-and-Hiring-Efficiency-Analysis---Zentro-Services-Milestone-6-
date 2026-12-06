@@ -1,0 +1,7 @@
+stage_no,stage,grain,entering,progressed,conversion_pct,dropoff_pct,dropoff_volume,share_of_total_losses_pct
+1,Requisition,requisition,1800.0,1800.0,100.0,0.0,0.0,
+2,Application,application,200355.0,128290.0,64.03,35.97,72065.0,53.23
+3,Interview,application,128290.0,110049.0,85.78,14.22,18241.0,13.47
+4,Selection,application,110049.0,110049.0,100.0,0.0,0.0,0.0
+5,Offer,application,110049.0,64966.0,59.03,40.97,45083.0,33.3
+6,Joining,application,64966.0,,,,,

@@ -1,0 +1,21 @@
+rule_name,affected_rows
+Interview before application,0
+Offer before interview,0
+Offer issued without Selected status,0
+Selected without an offer date,0
+Joining before offer,0
+Negative cycle time (any stage),0
+Days_to_Join differs from Joining_Date - Offer_Date,0
+Multiple offers for one application,0
+Application received after requisition closing date,10134
+Offers made against cancelled requisitions,10222
+Joined candidates on cancelled requisitions,0
+Requisitions marked Filled but hires below open positions,469
+Requisitions with hires above open positions,0
+Open requisitions with a closing date,0
+Offered salary outside requisition salary band,3138
+Joined but Training_Completed not Yes,0
+Training_Completed = Yes but not joined,0
+Rejection reason present on a joined record,0
+Candidate city differs from job location,23360
+Dates later than the analysis date (2026-12-04),3595

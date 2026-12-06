@@ -1,0 +1,19 @@
+application_source,applications,interviews,selections,offers,joins,conversion_pct,conversion_completed_reqs_pct,dropoff_volume,median_hire_ttf_days,share_of_applications_pct,share_of_joins_pct,join_share_index,conversion_sample_rule,materiality,conversion_class,completed_reqs_class,speed_class
+WhatsApp Campaign,19062,12216.0,10490.0,10490.0,6281.0,32.95,38.0,12781.0,32.0,9.51,9.67,1.017,Included,Material (>=5% share),In line,In line,Not slow
+Campus Drive,5858,3712.0,3221.0,3221.0,1929.0,32.93,38.18,3929.0,32.0,2.92,2.97,1.017,Included,Small share (<5%),In line,In line,Not slow
+Apna,15385,9962.0,8507.0,8507.0,5050.0,32.82,38.19,10335.0,31.0,7.68,7.77,1.012,Included,Material (>=5% share),In line,In line,Not slow
+Walk-In,18737,12012.0,10282.0,10282.0,6140.0,32.77,38.23,12597.0,32.0,9.35,9.45,1.011,Included,Material (>=5% share),In line,In line,Not slow
+Referral,27432,17504.0,15091.0,15091.0,8987.0,32.76,38.01,18445.0,31.0,13.69,13.83,1.01,Included,Material (>=5% share),In line,In line,Not slow
+WorkIndia,15193,9728.0,8296.0,8296.0,4961.0,32.65,37.94,10232.0,31.0,7.58,7.64,1.007,Included,Material (>=5% share),In line,In line,Not slow
+Telegram Campaign,3832,2407.0,2077.0,2077.0,1249.0,32.59,37.68,2583.0,31.0,1.91,1.92,1.007,Included,Small share (<5%),In line,In line,Not slow
+Company Website,16077,10378.0,8883.0,8883.0,5237.0,32.57,38.01,10840.0,31.0,8.02,8.06,1.005,Included,Material (>=5% share),In line,In line,Not slow
+Employee Referral,8567,5498.0,4700.0,4700.0,2789.0,32.56,37.54,5778.0,30.0,4.28,4.29,1.003,Included,Small share (<5%),In line,In line,Not slow
+Indeed,6807,4438.0,3809.0,3809.0,2209.0,32.45,37.8,4598.0,30.0,3.4,3.4,1.0,Included,Small share (<5%),In line,In line,Not slow
+Facebook Ads,18914,12056.0,10352.0,10352.0,6097.0,32.24,37.25,12817.0,31.0,9.44,9.38,0.994,Included,Material (>=5% share),In line,In line,Not slow
+Instagram Ads,8250,5306.0,4552.0,4552.0,2646.0,32.07,37.44,5604.0,31.0,4.12,4.07,0.989,Included,Small share (<5%),In line,In line,Not slow
+Google Ads,12848,8316.0,7150.0,7150.0,4109.0,31.98,37.33,8739.0,31.0,6.41,6.32,0.987,Included,Material (>=5% share),In line,In line,Not slow
+Organic Search,2511,1598.0,1369.0,1369.0,801.0,31.9,36.66,1710.0,29.0,1.25,1.23,0.986,Included,Small share (<5%),In line,In line,Not slow
+Naukri,7112,4536.0,3908.0,3908.0,2251.0,31.65,37.01,4861.0,29.0,3.55,3.46,0.976,Included,Small share (<5%),In line,In line,Not slow
+Job Fair,4006,2544.0,2179.0,2179.0,1254.0,31.3,36.71,2752.0,32.0,2.0,1.93,0.965,Included,Small share (<5%),In line,In line,Not slow
+Consultant,4301,2649.0,2281.0,2281.0,1334.0,31.02,36.68,2967.0,31.0,2.15,2.05,0.955,Included,Small share (<5%),In line,In line,Not slow
+LinkedIn,5463,3430.0,2902.0,2902.0,1642.0,30.06,34.83,3821.0,30.0,2.73,2.53,0.926,Included,Small share (<5%),In line,In line,Not slow

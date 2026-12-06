@@ -1,0 +1,8 @@
+check_name,issue_count
+Applications whose Job_ID is missing from requisitions,0
+Requisitions with no applications,0
+Applications with blank Candidate_ID,0
+Applications with blank Job_ID,0
+Application dates not found in Dim_Calendar,0
+Requisition start dates not found in Dim_Calendar,0
+Recruiter on application differs from recruiter on requisition,0

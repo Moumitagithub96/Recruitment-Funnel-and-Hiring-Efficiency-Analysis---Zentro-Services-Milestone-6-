@@ -1,0 +1,21 @@
+job_role,applications,interviews,selections,offers,joins,conversion_pct,conversion_completed_reqs_pct,dropoff_volume,median_hire_ttf_days,completed_reqs_with_join,median_req_ttf_days,pct_reqs_over_45_days,conversion_sample_rule,materiality,ttf_sample_rule,conversion_class,completed_reqs_class,speed_class
+Operations Executive,1985,1269.0,1049.0,1049.0,450.0,22.67,29.19,1535.0,24.0,29,36.0,3.4,Included,Small share (<5%),Low confidence (<30 completed reqs),Underperforming,Underperforming,Not slow
+HR Recruiter,1896,1228.0,1049.0,1049.0,486.0,25.63,32.61,1410.0,25.0,33,36.0,0.0,Included,Small share (<5%),Included,Underperforming,In line,Not slow
+Data Entry Operator,1791,1151.0,968.0,968.0,472.0,26.35,28.85,1319.0,24.0,36,35.5,11.1,Included,Small share (<5%),Included,In line,Underperforming,Not slow
+Hub Manager,2433,1560.0,1347.0,1347.0,648.0,26.63,30.14,1785.0,25.5,44,35.5,18.2,Included,Small share (<5%),Included,In line,In line,Not slow
+Recruitment Coordinator,2562,1649.0,1417.0,1417.0,685.0,26.74,30.52,1877.0,25.0,44,37.0,15.9,Included,Small share (<5%),Included,In line,In line,Not slow
+Field Executive,22154,13821.0,12339.0,12339.0,5953.0,26.87,37.7,16201.0,35.0,96,39.0,17.7,Included,Material (>=5% share),Included,In line,In line,Not slow
+Office Executive,1042,691.0,576.0,576.0,293.0,28.12,31.95,749.0,24.0,23,37.0,8.7,Included,Small share (<5%),Low confidence (<30 completed reqs),In line,In line,Not slow
+Customer Support Executive,1730,1109.0,967.0,967.0,488.0,28.21,31.68,1242.0,24.0,33,36.0,12.1,Included,Small share (<5%),Included,In line,In line,Not slow
+Telecaller,1377,897.0,715.0,715.0,389.0,28.25,31.28,988.0,25.0,29,36.0,6.9,Included,Small share (<5%),Low confidence (<30 completed reqs),In line,In line,Not slow
+Bike Delivery Partner,15025,9566.0,8100.0,8100.0,4301.0,28.63,35.58,10724.0,27.0,87,38.0,21.8,Included,Material (>=5% share),Included,In line,In line,Not slow
+Relationship Executive,1644,1082.0,888.0,888.0,491.0,29.87,32.16,1153.0,26.0,31,37.0,22.6,Included,Small share (<5%),Included,In line,In line,Not slow
+Area Manager,1452,898.0,797.0,797.0,435.0,29.96,32.97,1017.0,25.0,32,34.0,6.3,Included,Small share (<5%),Included,In line,In line,Not slow
+Cab Driver,16508,10667.0,9068.0,9068.0,5064.0,30.68,38.63,11444.0,29.0,115,38.0,25.2,Included,Material (>=5% share),Included,In line,In line,Not slow
+Van Driver,14942,9454.0,8234.0,8234.0,4607.0,30.83,35.6,10335.0,27.0,105,40.0,22.9,Included,Material (>=5% share),Included,In line,In line,Not slow
+Inventory Associate,23607,15219.0,12560.0,12560.0,7737.0,32.77,40.7,15870.0,38.0,109,40.0,23.9,Included,Material (>=5% share),Included,In line,In line,Not slow
+Loader,13191,8343.0,7200.0,7200.0,4405.0,33.39,34.86,8786.0,29.0,94,39.0,14.9,Included,Material (>=5% share),Included,In line,In line,Not slow
+EV Delivery Rider,17449,11145.0,9557.0,9557.0,6105.0,34.99,39.16,11344.0,30.0,111,39.0,19.8,Included,Material (>=5% share),Included,In line,In line,Not slow
+Warehouse Associate,19033,12189.0,10595.0,10595.0,6685.0,35.12,36.24,12348.0,32.0,123,39.0,29.3,Included,Material (>=5% share),Included,In line,In line,Not slow
+Picker & Packer,21704,13803.0,11886.0,11886.0,8080.0,37.23,40.02,13624.0,36.0,119,40.0,31.1,Included,Material (>=5% share),Included,In line,In line,Not slow
+House Helper,18830,12549.0,10737.0,10737.0,7192.0,38.19,41.08,11638.0,41.0,96,40.0,25.0,Included,Material (>=5% share),Included,In line,In line,Not slow

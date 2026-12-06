@@ -1,0 +1,9 @@
+step,row_count,distinct_keys
+raw_application,200355,200355
+app_clean,200355,200355
+agg_interview,200355,200355
+agg_offer,110049,110049
+agg_post_offer,110049,110049
+recruitment_journey,200355,200355
+raw_requisition,1800,1800
+req_clean,1800,1800

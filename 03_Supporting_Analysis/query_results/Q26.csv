@@ -1,0 +1,6 @@
+stage,entering,progressed,conversion_pct,dropoff_volume
+Application,144531.0,92688.0,64.13,51843.0
+Interview,92688.0,79159.0,85.4,13529.0
+Selection,79159.0,79159.0,100.0,0.0
+Offer,79159.0,54450.0,68.79,24709.0
+Overall (application to join),144531.0,54450.0,37.67,90081.0

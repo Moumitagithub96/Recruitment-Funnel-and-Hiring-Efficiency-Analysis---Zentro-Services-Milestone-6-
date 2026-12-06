@@ -1,0 +1,5 @@
+req_group,size_group,completed_reqs,med_start_to_last_hire_application,med_app_to_interview,med_interview_to_offer,med_offer_to_join,med_time_to_fill
+Within 45 days,<=50 positions,1020,14.0,8.0,2.0,13.0,37.0
+Over 45 days,<=50 positions,183,26.0,9.0,2.0,14.0,49.0
+Within 45 days,>50 positions,84,16.0,9.0,2.0,14.0,40.0
+Over 45 days,>50 positions,102,30.0,9.0,2.0,14.0,54.0

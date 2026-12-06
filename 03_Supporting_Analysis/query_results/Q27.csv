@@ -1,0 +1,35 @@
+transition,outcome,recorded_reason,applications,pct_of_transition_losses
+Application -> Interview,No Show,No Show,14963,20.76
+Application -> Interview,Not Scheduled,Salary Issue,10426,14.47
+Application -> Interview,Not Scheduled,Location Issue,10379,14.4
+Application -> Interview,Not Scheduled,Documents Missing,10363,14.38
+Application -> Interview,Not Scheduled,Not Eligible,10323,14.32
+Application -> Interview,Not Scheduled,Not Interested,10280,14.26
+Application -> Interview,Not Scheduled,Lost Contact,3585,4.97
+Application -> Interview,No Show,Salary Issue,358,0.5
+Application -> Interview,No Show,Location Issue,356,0.49
+Application -> Interview,No Show,Documents Missing,349,0.48
+Application -> Interview,No Show,Not Interested,347,0.48
+Application -> Interview,No Show,Not Eligible,336,0.47
+Interview -> Selection,Rejected,Poor Communication,2623,14.38
+Interview -> Selection,Rejected,Failed Verification,2611,14.31
+Interview -> Selection,Rejected,Location Issue,2603,14.27
+Interview -> Selection,Rejected,Not Eligible,2591,14.2
+Interview -> Selection,Rejected,Salary Issue,2590,14.2
+Interview -> Selection,Rejected,Background Verification Failed,2570,14.09
+Interview -> Selection,Waitlisted,Failed Verification,466,2.55
+Interview -> Selection,Waitlisted,Background Verification Failed,459,2.52
+Interview -> Selection,Waitlisted,Not Eligible,448,2.46
+Interview -> Selection,Waitlisted,Location Issue,438,2.4
+Interview -> Selection,Waitlisted,Salary Issue,423,2.32
+Interview -> Selection,Waitlisted,Poor Communication,419,2.3
+Offer -> Joining,Offer Declined,(see Q57-Q58),15565,34.53
+Offer -> Joining,On Hold,(see Q57-Q58),7016,15.56
+Offer -> Joining,No Show,(see Q57-Q58),5235,11.61
+Offer -> Joining,Offer Declined (cancelled requisition),(see Q57-Q58),4575,10.15
+Offer -> Joining,Waitlisted,(see Q57-Q58),3526,7.82
+Offer -> Joining,Cancelled,(see Q57-Q58),3519,7.81
+Offer -> Joining,On Hold (cancelled requisition),(see Q57-Q58),2078,4.61
+Offer -> Joining,No Show (cancelled requisition),(see Q57-Q58),1548,3.43
+Offer -> Joining,Waitlisted (cancelled requisition),(see Q57-Q58),1015,2.25
+Offer -> Joining,Cancelled (cancelled requisition),(see Q57-Q58),1006,2.23

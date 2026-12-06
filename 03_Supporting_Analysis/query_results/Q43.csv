@@ -1,0 +1,11 @@
+department,applications,interviews,selections,offers,joins,conversion_pct,conversion_completed_reqs_pct,pct_apps_on_cancelled_reqs,share_of_applications_pct,dropoff_volume,median_hire_ttf_days,completed_reqs_with_join,median_req_ttf_days,pct_reqs_over_45_days,conversion_sample_rule,materiality,ttf_sample_rule,conversion_class,completed_reqs_class,speed_class
+Human Resources,4458,2877.0,2466.0,2466.0,1171.0,26.27,31.32,9.6,2.23,3287.0,25.0,77,37.0,9.1,Included,Small share (<5%),Included,In line,In line,Not slow
+Operations,25930,16241.0,14356.0,14356.0,6875.0,26.51,35.91,19.1,12.94,19055.0,32.0,161,38.0,13.7,Included,Material (>=5% share),Included,In line,In line,Not slow
+Management,3885,2458.0,2144.0,2144.0,1083.0,27.88,31.22,5.0,1.94,2802.0,25.0,76,35.0,13.2,Included,Small share (<5%),Included,In line,In line,Not slow
+Administration,1042,691.0,576.0,576.0,293.0,28.12,31.95,9.3,0.52,749.0,24.0,23,37.0,8.7,Included,Small share (<5%),Low confidence (<30 completed reqs),In line,In line,Not slow
+Customer Support,1730,1109.0,967.0,967.0,488.0,28.21,31.68,4.8,0.86,1242.0,24.0,33,36.0,12.1,Included,Small share (<5%),Included,In line,In line,Not slow
+Sales,3021,1979.0,1603.0,1603.0,880.0,29.13,31.74,3.1,1.51,2141.0,25.0,60,36.0,15.0,Included,Small share (<5%),Included,In line,In line,Not slow
+Mobility,16508,10667.0,9068.0,9068.0,5064.0,30.68,38.63,17.1,8.24,11444.0,29.0,115,38.0,25.2,Included,Material (>=5% share),Included,In line,In line,Not slow
+Logistics,47416,30165.0,25891.0,25891.0,15013.0,31.66,37.1,7.7,23.67,32403.0,28.0,303,39.0,21.5,Included,Material (>=5% share),Included,In line,In line,Not slow
+Supply Chain,77535,49554.0,42241.0,42241.0,26907.0,34.7,38.59,7.0,38.7,50628.0,34.0,445,40.0,25.4,Included,Material (>=5% share),Included,In line,In line,Not slow
+Household Services,18830,12549.0,10737.0,10737.0,7192.0,38.19,41.08,5.1,9.4,11638.0,41.0,96,40.0,25.0,Included,Material (>=5% share),Included,In line,In line,Not slow

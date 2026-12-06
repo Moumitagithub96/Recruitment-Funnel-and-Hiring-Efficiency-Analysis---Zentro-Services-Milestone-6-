@@ -1,0 +1,7 @@
+check_name,expected,actual
+Journey rows = raw application rows,200355,200355.0
+Duplicate application IDs in journey,0,0.0
+Journey rows without a matched requisition,0,0.0
+req_outcome rows = requisitions,1800,1800.0
+Applications summed over req_outcome = journey rows,200355,200355.0
+seg_app_long rows = 5 x applications,1001775,1001775.0

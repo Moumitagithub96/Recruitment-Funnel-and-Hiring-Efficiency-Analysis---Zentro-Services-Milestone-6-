@@ -1,0 +1,29 @@
+field,value,records
+Background_Verification,(blank),90306
+Background_Verification,Pass,80940
+Background_Verification,Pending,18703
+Background_Verification,Fail,10406
+Document_Verification,(blank),90306
+Document_Verification,Complete,81849
+Document_Verification,Pending,15045
+Document_Verification,Incomplete,13155
+Final_Status,Selected,110049
+Final_Status,Rejected,84393
+Final_Status,Waitlisted,5913
+Interview_Status,Completed,128290
+Interview_Status,Not Scheduled,55356
+Interview_Status,No Show,16709
+Joining_Status,Joined,64966
+Joining_Status,Rejected,63383
+Joining_Status,No Show,23492
+Joining_Status,Offer Declined,20140
+Joining_Status,On Hold,13395
+Joining_Status,Waitlisted,10454
+Joining_Status,Cancelled,4525
+Requisition Status,Filled,972
+Requisition Status,Closed,417
+Requisition Status,Open,267
+Requisition Status,Cancelled,144
+Training_Completed,(blank),90306
+Training_Completed,Yes,64966
+Training_Completed,No,45083

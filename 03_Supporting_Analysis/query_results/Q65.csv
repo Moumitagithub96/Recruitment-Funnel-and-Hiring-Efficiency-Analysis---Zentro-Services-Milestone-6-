@@ -1,0 +1,4 @@
+check_name,expected,actual
+Requisition rows loaded,1800,1800
+Application rows loaded,200355,200355
+Calendar rows loaded,1096,1096

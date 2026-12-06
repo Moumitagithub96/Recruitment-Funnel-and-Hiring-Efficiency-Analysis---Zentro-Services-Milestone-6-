@@ -1,0 +1,26 @@
+recruiter,applications,interviews,selections,offers,joins,conversion_pct,conversion_completed_reqs_pct,dropoff_volume,median_hire_ttf_days,completed_reqs_with_join,median_req_ttf_days,pct_reqs_over_45_days,conversion_sample_rule,ttf_sample_rule,conversion_class,completed_reqs_class,speed_class
+Abhishek Rawat,11263,6958.0,6191.0,6191.0,1811.0,16.08,35.81,9452.0,27.0,49,40.0,16.3,Included,Included,Underperforming,In line,Not slow
+Sai Desai,9770,6205.0,5163.0,5163.0,2195.0,22.47,32.03,7575.0,29.0,62,37.5,24.2,Included,Included,Underperforming,In line,Not slow
+Ishita Iyer,7975,5273.0,4335.0,4335.0,1839.0,23.06,32.52,6136.0,26.0,61,38.0,23.0,Included,Included,Underperforming,In line,Not slow
+Yash Pandey,4621,2974.0,2537.0,2537.0,1156.0,25.02,32.59,3465.0,25.0,45,38.0,15.6,Included,Included,Underperforming,In line,Not slow
+Yash Singh,7208,4603.0,4103.0,4103.0,1848.0,25.64,32.88,5360.0,30.0,49,37.0,8.2,Included,Included,Underperforming,In line,Not slow
+Suman Kapoor,5650,3597.0,3143.0,3143.0,1641.0,29.04,33.3,4009.0,26.0,63,39.0,17.5,Included,Included,In line,In line,Not slow
+Sonal Ansari,5607,3595.0,2986.0,2986.0,1648.0,29.39,33.33,3959.0,25.0,61,39.0,21.3,Included,Included,In line,In line,Not slow
+Mohit Jain,5400,3460.0,2975.0,2975.0,1630.0,30.19,31.91,3770.0,27.0,58,40.0,24.1,Included,Included,In line,In line,Not slow
+Naveen Tiwari,8387,5191.0,4507.0,4507.0,2653.0,31.63,35.91,5734.0,31.0,56,38.0,16.1,Included,Included,In line,In line,Not slow
+Anjali Joshi,6868,4648.0,3941.0,3941.0,2212.0,32.21,31.37,4656.0,30.0,45,37.0,17.8,Included,Included,In line,In line,Not slow
+Payal Shah,7384,4729.0,4084.0,4084.0,2394.0,32.42,36.57,4990.0,28.0,58,38.0,15.5,Included,Included,In line,In line,Not slow
+Jyoti Bose,8035,5100.0,4280.0,4280.0,2611.0,32.5,35.4,5424.0,34.0,47,39.0,23.4,Included,Included,In line,In line,Not slow
+Manish Agarwal,5626,3672.0,2962.0,2962.0,1872.0,33.27,36.16,3754.0,27.0,51,41.0,35.3,Included,Included,In line,In line,Not slow
+Vinod Menon,7318,4673.0,4084.0,4084.0,2438.0,33.32,38.16,4880.0,27.0,62,38.0,22.6,Included,Included,In line,In line,Not slow
+Sai Thakur,8421,5467.0,4739.0,4739.0,2808.0,33.35,38.19,5613.0,31.0,72,39.5,20.8,Included,Included,In line,In line,Not slow
+Yash Sen,5435,3505.0,2993.0,2993.0,1883.0,34.65,39.14,3552.0,29.0,48,36.0,18.8,Included,Included,In line,In line,Not slow
+Amit Chopra,8663,5464.0,4818.0,4818.0,3075.0,35.5,40.72,5588.0,33.0,52,39.0,26.9,Included,Included,In line,In line,Not slow
+Yash Rawat,9346,5949.0,5044.0,5044.0,3385.0,36.22,38.96,5961.0,31.0,51,39.0,27.5,Included,Included,In line,In line,Not slow
+Naveen Desai,11072,7262.0,6123.0,6123.0,4055.0,36.62,42.23,7017.0,39.0,53,39.0,20.8,Included,Included,In line,In line,Not slow
+Reyansh Rawat,10130,6152.0,5588.0,5588.0,3834.0,37.85,39.08,6296.0,43.0,62,39.0,19.4,Included,Included,In line,In line,Not slow
+Kavya Das,6291,4034.0,3586.0,3586.0,2384.0,37.9,42.54,3907.0,35.0,45,39.0,17.8,Included,Included,In line,In line,Not slow
+Arjun Rao,10362,6616.0,5623.0,5623.0,3972.0,38.33,40.37,6390.0,36.0,71,38.0,19.7,Included,Included,In line,In line,Not slow
+Krishna Sheikh,7071,4476.0,3977.0,3977.0,2746.0,38.83,40.0,4325.0,31.0,57,38.0,15.8,Included,Included,In line,In line,Not slow
+Abhishek Mishra,10705,7026.0,5916.0,5916.0,4181.0,39.06,39.66,6524.0,39.0,57,37.0,14.0,Included,Included,Above baseline,In line,Not slow
+Aditi Sen,11747,7661.0,6351.0,6351.0,4695.0,39.97,41.3,7052.0,38.0,54,39.0,29.6,Included,Included,Above baseline,In line,Not slow

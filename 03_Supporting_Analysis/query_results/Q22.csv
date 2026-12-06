@@ -1,0 +1,23 @@
+metric,value
+Total requisitions,1800.0
+Completed requisitions (Filled + Closed),1389.0
+Open requisitions,267.0
+Cancelled requisitions,144.0
+Total open positions,87287.0
+Total applications,200355.0
+Distinct application IDs (candidates not separately identifiable),200355.0
+Interviews completed,128290.0
+Selections,110049.0
+Offers issued,110049.0
+Offers not explicitly declined (acceptance proxy),89909.0
+Actual joins,64966.0
+Overall application-to-join conversion %,32.43
+Overall drop-off %,67.57
+"Position fill rate % (hires / open positions, all reqs)",74.43
+"Median time to fill, days (completed reqs, start to last join)",39.0
+"Median time to first join, days (completed reqs)",11.0
+"Median hire-level time to fill, days (start to each join)",31.0
+Completed requisitions exceeding 45 days,285.0
+Completed requisitions exceeding 45 days %,20.52
+Hires joining more than 45 days after requisition start %,27.69
+Open requisitions already older than 45 days (at 2026-12-31),242.0

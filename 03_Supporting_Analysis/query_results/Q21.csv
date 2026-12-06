@@ -1,0 +1,5 @@
+req_status,requisitions,open_positions,actual_hires,position_fill_pct,applications,offers,joins,app_to_join_pct,fully_staffed_reqs
+Filled,972,42211.0,39179.0,92.8,101041.0,55454.0,39179.0,38.8,503
+Closed,417,19518.0,15271.0,78.2,43490.0,23705.0,15271.0,35.1,10
+Open,267,17075.0,10516.0,61.6,37072.0,20668.0,10516.0,28.4,2
+Cancelled,144,8483.0,0.0,0.0,18752.0,10222.0,0.0,0.0,0

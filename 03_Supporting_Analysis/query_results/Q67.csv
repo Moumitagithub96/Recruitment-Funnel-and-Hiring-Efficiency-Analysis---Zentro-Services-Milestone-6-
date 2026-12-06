@@ -1,0 +1,5 @@
+check_name,expected,actual
+Sum of stage drop-offs = applications - joins,135389.0,135389.0
+"Product of stage conversions = overall conversion (x10000, rounded)",3243.0,3243.0
+Records violating stage nesting,0.0,0.0
+Segment joins summed per dimension = total joins (5 dimensions),324830.0,324830.0

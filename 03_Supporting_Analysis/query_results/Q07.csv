@@ -1,0 +1,9 @@
+date_column,min_date,max_date,populated
+Recruitment_Start_Date,2024-01-02,2026-12-04,1800
+Expected_Closing_Date,2024-01-14,2026-12-31,1800
+Closing_Date,2024-01-22,2026-12-16,1533
+Application_Date,2024-01-02,2026-12-31,200355
+Interview_Date,2024-01-03,2026-12-31,144999
+Offer_Date,2024-01-05,2026-12-31,110049
+Joining_Date,2024-01-07,2026-12-31,64966
+Calendar Date,2024-01-01,2026-12-31,1096

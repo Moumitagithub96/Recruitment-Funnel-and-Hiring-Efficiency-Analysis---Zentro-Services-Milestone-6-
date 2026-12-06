@@ -1,0 +1,7 @@
+check_name,issue_count
+Full-row duplicates in raw_application,0
+Duplicate Candidate_ID (application key),0
+Duplicate Job_ID (requisition key),0
+Duplicate calendar dates,0
+Phone numbers shared by more than one application,7
+Same phone applying twice to the same requisition,0

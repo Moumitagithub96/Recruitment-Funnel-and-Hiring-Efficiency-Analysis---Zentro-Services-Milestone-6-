@@ -1,0 +1,5 @@
+salary_gap_band,offers,joins,offer_to_join_pct,lost_offers,declined_pct,salary_issue_reason_pct,verification_cleared_pct,median_gap_pct,median_offer_to_join_days
+1. More than 5% below expectation,17413,9649.0,55.41,7764.0,20.08,5.42,61.64,-6.77,8.0
+2. 0-5% below expectation,25151,16876.0,67.1,8275.0,14.72,4.16,71.8,-2.48,9.0
+3. 0-5% above expectation,25713,17293.0,67.25,8420.0,14.56,4.11,71.84,2.51,8.0
+4. 5% or more above expectation,10882,10632.0,97.7,250.0,1.05,0.25,98.02,6.57,9.0

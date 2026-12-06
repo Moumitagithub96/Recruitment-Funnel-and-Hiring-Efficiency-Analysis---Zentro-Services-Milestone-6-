@@ -1,0 +1,5 @@
+dimension,segment,applications,completed_reqs_with_join,conversion_sample_rule,ttf_sample_rule,materiality
+Department,Administration,1042,23,Included,Low confidence (<30 completed reqs),Small share (<5%)
+Job Role,Office Executive,1042,23,Included,Low confidence (<30 completed reqs),Small share (<5%)
+Job Role,Operations Executive,1985,29,Included,Low confidence (<30 completed reqs),Small share (<5%)
+Job Role,Telecaller,1377,29,Included,Low confidence (<30 completed reqs),Small share (<5%)

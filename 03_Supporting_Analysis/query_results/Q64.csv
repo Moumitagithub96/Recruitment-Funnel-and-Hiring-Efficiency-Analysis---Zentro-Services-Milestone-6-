@@ -1,0 +1,10 @@
+id,finding,stage,volume_unit,loss_volume,loss_rate_pct,cause_type,controllability,confidence,volume_tier,rate_tier,priority
+F1,"Applications rejected at screening, never interviewed",Application -> Interview,applications,55356.0,27.63,"Sourcing fit (salary, location, eligibility) + candidate follow-up",Medium-High,Medium (reasons evenly spread),High volume,High rate,Priority 1 - act now
+F2,Offers lost because verification/documents were not cleared,Offer -> Joining,offers (completed reqs),21229.0,26.82,Post-offer process + candidate,Medium-High,Medium (direction of cause unclear),High volume,High rate,Priority 1 - act now
+F3,Applications worked on requisitions later cancelled,All stages,applications,18752.0,9.36,Client decision; pipeline handling internal,Medium,High,Medium volume,Low rate,Priority 2 - plan
+F4,Interview no-shows,Application -> Interview,applications,16709.0,8.34,Candidate behaviour (influenceable),Medium,High,Medium volume,Low rate,Priority 2 - plan
+F5,Offers more than 5% below candidate expectation (lost),Offer -> Joining,offers (completed reqs),7764.0,44.59,Offer design within client budget,Medium,Medium (overlaps with verification),Medium volume,High rate,Priority 2 - plan
+F6,Interviewed candidates not selected,Interview -> Selection,applications,18241.0,14.22,Candidate quality / fit,Low-Medium,High,Medium volume,Medium rate,Priority 3 - monitor
+F7,Completed requisitions over 45 days (positions affected),Requisition -> Joining,open positions,35835.0,20.52,Requisition volume vs sourcing pace; unrealistic plans,Medium,High,High volume,Medium rate,Priority 2 - plan
+F8,Recruiter conversion gaps (raw),All stages,n/a,,,"Requisition mix (status, size, department)",Low,Low (disappears after adjustment),n/a,n/a,Monitor - no action on current evidence
+F9,Application source differences,All stages,n/a,,,Channel,Low,High (differences are small),n/a,n/a,Monitor - no action on current evidence
